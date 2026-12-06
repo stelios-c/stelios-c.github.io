@@ -19,7 +19,7 @@ I have subject matter expertise in:
 - Frequent locations of oceanic fronts as an indicator of pelagic diversity: Application to marine protected areas and renewables Miller, P.I. & Christodoulou, S. (2014) Marine Policy. [https://doi.org/10.1016/j.marpol.2013.09.009](https://doi.org/10.1016/j.marpol.2013.09.009)
 
 ## Presentations and Talks
-- Will Santa's GPS work this Xmas? An Interference Risk Assessment. Lightning talk, Python Glasgow October 2026.
+- [Will Santa's GPS work? A GeoPandas powered interference assessment](https://github.com/stelios-c/GPS_analysis/blob/main/scandi_baltic/Santa_GPS_PyData_Lon_Dec2026.pdf). Lightning talk, Python Glasgow October 2026. PyData London December 2026.
 - [Web-scraping Wikipedia in the era of LLMs](https://github.com/stelios-c/wikidata_experimental/blob/master/web_scraping_wikipedia.pdf). Presentation to Edinburgh Data Science and AI meetup, June 2026.
 - Inmarsat monitoring for GNSS situational awareness. [IALA](https://www.iala.int/) [DTEC](https://www.iala.int/about-iala/committees/enav/)6 meeting, March 2026.
 - [Github Codespaces for Python Data Analysis](https://docs.google.com/presentation/d/1C1cgSZ5gM4XpcPjzJoZpkcQOeuFuV8nO7Uy4YADg3R4/edit?usp=sharing) Presentation to [Python Glasgow meetup](https://www.youtube.com/live/ZsoH3S7CHM4), February 2026. Lightning talk in PyData London, March 2026
